@@ -12,7 +12,7 @@ Applicazione web per l'elaborazione e generazione di codici fiscali italiani da 
 
 ## 🚀 Demo Live
 
-[Visualizza l'applicazione su GitHub Pages](https://tuousername.github.io/CF-parser/)
+[Visualizza l'applicazione su GitHub Pages](https://deadbringer17.github.io/CF-parser/)
 
 ## 🛠️ Tecnologie
 
@@ -25,7 +25,7 @@ Applicazione web per l'elaborazione e generazione di codici fiscali italiani da 
 
 ```bash
 # Clona il repository
-git clone https://github.com/tuousername/CF-parser.git
+git clone https://github.com/deadbringer17/CF-parser.git
 cd CF-parser
 
 # Installa le dipendenze
@@ -75,7 +75,3 @@ MIT License - vedi il file [LICENSE](LICENSE) per i dettagli.
 ## 🤝 Contributi
 
 I contributi sono benvenuti! Apri una issue o una pull request.
-
----
-
-**Nota**: Ricorda di sostituire `tuousername` con il tuo username GitHub nel README e nel workflow.
